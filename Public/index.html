@@ -97,6 +97,7 @@
       letter-spacing: -0.045em;
     }
     .container-tight { max-width: 1160px; }
+    #mainContent { overflow-x: clip; }
     .btn-rise,
     .nav-link,
     .feature-line,
@@ -129,7 +130,6 @@
     }
     .hero-shell {
       position: relative;
-      min-height: calc(100vh - 4.5rem);
       isolation: isolate;
       background: linear-gradient(110deg, rgba(19, 26, 63, 0.94) 0%, rgba(32, 43, 95, 0.84) 44%, rgba(32, 43, 95, 0.32) 68%, rgba(32, 43, 95, 0.14) 100%);
     }
@@ -401,8 +401,10 @@
     }
     .pool-card {
       position: relative;
+      container-type: inline-size;
       min-height: 18rem;
       padding: clamp(1.5rem, 4vw, 2.5rem);
+      padding-bottom: 6rem;
       overflow: hidden;
       background: rgba(255, 255, 255, 0.95);
       color: var(--page-ink);
@@ -414,7 +416,11 @@
     .pool-card--half { grid-column: span 6; }
     .pool-card--dark { background: var(--brand-field); color: #fff; }
     .pool-card--dark:hover { background: #26336d; }
-    .pool-card h3 { font-size: clamp(2.3rem, 4vw, 4rem); line-height: 0.92; }
+    .pool-card h3 {
+      font-size: clamp(1.625rem, 15.5cqi, 4rem);
+      line-height: 0.92;
+      overflow-wrap: anywhere;
+    }
     .pool-card p { max-width: 40rem; line-height: 1.7; }
     .pool-card a { position: absolute; inset: 0; }
     .pool-card-arrow {
@@ -439,7 +445,11 @@
     }
     .journey-layout { display: grid; gap: 5rem; grid-template-columns: minmax(18rem, 0.78fr) minmax(0, 1.22fr); }
     .journey-copy { align-self: start; }
-    .journey-copy h2 { font-size: clamp(3.2rem, 6vw, 6rem); line-height: 0.9; }
+    .journey-copy h2 {
+      font-size: clamp(2.75rem, 4vw, 4rem);
+      line-height: 0.95;
+      text-wrap: balance;
+    }
     .journey-gallery { display: grid; gap: 9rem; padding-block: 3rem 10rem; }
     .journey-panel { opacity: 0.24; transform: scale(0.84); transform-origin: center; }
     .journey-panel img { width: 100%; border-radius: 1.8rem; box-shadow: 0 30px 80px rgba(0,0,0,0.36); }
@@ -487,9 +497,27 @@
       0%, 100% { transform: translateY(0); }
       50% { transform: translateY(-4px); }
     }
+    @media (min-width: 1024px) {
+      .hero-layout {
+        min-height: calc(100svh - 4.625rem);
+        padding-block: clamp(2.5rem, 8svh, 6rem);
+      }
+      .hero-visual { min-height: clamp(20rem, 72svh, 36rem); }
+      .hero-product { width: min(21rem, 92%, 40svh); }
+      .hero-product-secondary { width: min(16rem, 70%, 34svh); }
+      .journey-panel img {
+        width: auto;
+        max-height: 65svh;
+      }
+    }
+    @media (min-width: 1025px) and (min-height: 600px) and (prefers-reduced-motion: no-preference) {
+      .journey-copy {
+        position: sticky;
+        top: 7rem;
+      }
+    }
     @media (max-width: 1024px) {
       .hero-shell {
-        min-height: auto;
         background: linear-gradient(180deg, rgba(19, 26, 63, 0.92) 0%, rgba(32, 43, 95, 0.82) 48%, rgba(19, 26, 63, 0.9) 100%);
       }
       .hero-shell::before {
@@ -505,6 +533,10 @@
       .hero-phone-secondary {
         right: 4%;
       }
+      .pool-card--tall,
+      .pool-card--quarter,
+      .pool-card--half { grid-column: span 6; }
+      .pool-card--tall { grid-row: auto; min-height: 18rem; }
       .journey-layout { grid-template-columns: 1fr; gap: 2rem; }
       .journey-gallery { gap: 4rem; padding-block: 0 2rem; }
     }
@@ -562,7 +594,6 @@
       .pool-card--tall { grid-row: auto; min-height: 15rem; }
       .pool-card {
         min-height: 17rem;
-        padding-bottom: 6rem;
       }
       .pool-card-arrow {
         right: 1.5rem;
@@ -625,10 +656,10 @@
     </div>
   </header>
 
-  <main id="mainContent" class="w-full max-w-full overflow-x-hidden" tabindex="-1">
+  <main id="mainContent" class="w-full max-w-full" tabindex="-1">
     <div id="top" aria-hidden="true"></div>
     <section class="hero-shell overflow-hidden text-white">
-      <div class="mx-auto grid min-h-[calc(100vh-2rem)] container-tight items-center gap-8 px-4 pb-20 pt-28 lg:grid-cols-[minmax(0,1.35fr)_minmax(20rem,0.65fr)] lg:gap-12 lg:py-24">
+      <div class="hero-layout mx-auto grid container-tight items-center gap-8 px-4 pb-20 pt-28 lg:grid-cols-[minmax(0,1.35fr)_minmax(20rem,0.65fr)] lg:gap-12">
         <div class="hero-copy">
           <h1 class="font-extrabold uppercase">Football pools <span class="block text-gold">without the spreadsheet.</span></h1>
           <p class="mt-7 max-w-2xl text-base leading-7 text-white/82 sm:text-xl sm:leading-8">Run picks, standings, reminders, and pool setup from one place, so game day stays focused on the people playing.</p>
@@ -1009,9 +1040,6 @@
       gsap.from('.hero-copy > *', { y: 36, opacity: 0, duration: 0.9, stagger: 0.1, ease: 'power3.out' });
       gsap.from('.hero-product', { scale: 0.82, rotate: 10, opacity: 0, duration: 1.1, ease: 'power3.out' });
       gsap.from('.hero-product-secondary', { scale: 0.78, rotate: -14, opacity: 0, duration: 1.1, delay: 0.18, ease: 'power3.out' });
-      if (window.matchMedia('(min-width: 1025px)').matches) {
-        ScrollTrigger.create({ trigger: '.journey', start: 'top top', end: 'bottom bottom', pin: '.journey-copy', pinSpacing: false });
-      }
       document.querySelectorAll('.journey-panel').forEach((panel) => {
         gsap.fromTo(panel,
           { scale: 0.84, opacity: 0.24 },

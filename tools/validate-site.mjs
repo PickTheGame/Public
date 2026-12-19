@@ -56,7 +56,7 @@ const home = readFileSync(join(publicRoot, 'index.html'), 'utf8');
 record(!/(cdn\.tailwindcss|fonts\.googleapis|unpkg\.com\/aos|data-aos)/i.test(home), 'index.html: runtime styling or AOS dependency remains');
 record((home.match(/<section class="hero-shell[\s\S]*?<\/section>/)?.[0].match(/<a\b/g) ?? []).length === 2, 'index.html: hero must contain exactly two primary actions');
 record(/prefers-reduced-motion:\s*reduce/i.test(home), 'index.html: missing reduced-motion fallback');
-record(/ScrollTrigger\.create/i.test(home) && /pin:\s*['"]\.journey-copy['"]/i.test(home), 'index.html: pinned journey motion is not wired');
+record(/\.journey-copy\s*\{[^}]*position:\s*sticky\b/i.test(home), 'index.html: sticky journey copy is not wired');
 
 const newsFiles = htmlFiles.filter((path) => path.includes(`${join('Public', 'news')}`) && !path.endsWith(join('news', 'welcome', 'index.html')));
 for (const path of newsFiles) {

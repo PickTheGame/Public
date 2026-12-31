@@ -32,6 +32,11 @@ jobs:
       - name: Build HelpDesk into Public/help
         run: npm run build:help
 
+      - name: Embed FAQ cards for Coach AI
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: node tools/embed-faq.mjs
+
       - name: Configure AWS credentials
         uses: aws-actions/configure-aws-credentials@v4
         with:

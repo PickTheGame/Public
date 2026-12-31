@@ -37,7 +37,7 @@ Commissioners have full control over their pool. They can:
 
 Yes. Commissioners can edit a player's picks.
 
-The player will receive an email notification when changes are made.
+Open **Pool Settings → Submit on behalf**, select the member and check the saved picks before submitting. The audit log records the submission. The player receives an email if pick-submission notifications are enabled.
 
 ### Can a commissioner remove a player or lock the pool?
 **Tags:** remove player, lock pool, management, permissions
@@ -65,7 +65,7 @@ Weekly game selection can be changed only while that week's edit window is open.
 
 Yes. Go to:
 
-**Pool Settings -> Week Settings -> Game Selection**
+**Pool Settings → Game Selection**
 
 Commissioners can select all games, clear the week, search by team, and choose the exact games that count for the current week.
 
@@ -74,7 +74,7 @@ Commissioners can select all games, clear the week, search by team, and choose t
 
 Yes. Go to:
 
-**Pool Settings -> Standings Columns**
+**Pool Settings → Standings Columns**
 
 Commissioners can show or hide total correct picks, lowest week, adjusted totals, confidence point totals, lowest confidence point week, and cumulative tiebreaker margin. Confidence point columns only appear for Confidence pools.
 
@@ -83,7 +83,7 @@ Commissioners can show or hide total correct picks, lowest week, adjusted totals
 
 Yes. Go to:
 
-**Pool Settings -> Audit Logs**
+**Pool Settings → Audit Logs**
 
 The audit log records activity such as player submissions, commissioner submissions on behalf of players, pool setting changes, and week starts. The table can also be downloaded as a CSV file.
 
@@ -91,3 +91,8 @@ The audit log records activity such as player submissions, commissioner submissi
 **Tags:** reminders, missing picks, coach-ai, notifications
 
 Yes. A commissioner can ask **Coach AI** who has incomplete picks and have it preview the reminder recipients. Coach AI asks for confirmation before sending the reminders.
+
+### Where can I check who still needs to submit?
+**Tags:** submission status, submit on behalf, missing picks, bracket, squares, survivor
+
+Open **Pool Settings → Submit on behalf** to review member status for your game type. You can enter picks for a member in any format, including Bracket and Squares. Check **Audit Logs** to verify a submission afterward.

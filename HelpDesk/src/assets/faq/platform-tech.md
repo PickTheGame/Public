@@ -102,3 +102,8 @@ Changing or removing your saved phone number revokes its SMS enrollment and turn
 **Tags:** sms, picks, deadlines, notifications
 
 No. An SMS reminder does not change your pool's deadline or reopen locked games. Text messages can be delayed or fail to arrive. Check your pool in the app and confirm your picks are saved before the deadline.
+
+### Why do kickoff times look different when I travel?
+**Tags:** time zone, account, device, deadlines
+
+The app saves your device’s time zone to your account when you sign in. Check your device’s time zone and the deadline shown on Home. A game kicking off at 8 p.m. Eastern starts at 5 p.m. Pacific for everyone making picks.

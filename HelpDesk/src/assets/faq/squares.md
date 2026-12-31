@@ -1,5 +1,5 @@
 ---
-title: Super Bowl Squares FAQ
+title: Squares FAQ
 slug: super-bowl-squares
 category: squares
 tags:
@@ -8,7 +8,17 @@ tags:
   - grid
 ---
 
-# Super Bowl Squares FAQ — Pick the Game Pools
+# Squares FAQ — Pick the Game Pools
+
+### Which games can I use for Squares?
+**Tags:** squares, college, cfp, super bowl, playoffs
+
+Choose **Squares** during setup and select an available event. The game list includes College Football Playoff matchups and the Super Bowl. Check the teams and kickoff before inviting players.
+
+### How do I claim squares?
+**Tags:** squares, board, save, mobile
+
+Open **Pick**, select available squares up to your pool’s limit and save. On a phone, use the save bar at the bottom of the board. Check the board again to confirm your selections.
 
 ### When are square numbers assigned?
 **Tags:** squares, superbowl, assignment, rules

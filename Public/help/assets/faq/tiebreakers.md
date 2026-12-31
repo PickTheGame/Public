@@ -13,7 +13,7 @@ tags:
 ### How is the tiebreaker calculated?
 **Tags:** tiebreaker, scoring, rules
 
-The tiebreaker is based on **closest to the actual points scored**, regardless of whether the guess is over or under.  
+For weekly Pick’em and Confidence pools with a tiebreaker, predict the combined score of the designated game. The winner among tied players is **closest to the actual total**, regardless of whether the guess is over or under.  
 The difference from the actual score is what matters.
 
 Example:
@@ -23,7 +23,7 @@ Example:
 | 40 | 44 | 4 | 
 | 48 | 44 | 4 | 
 
-Both are equally close.
+Both are equally close. If their other scoring results match, the players share a rank.
 
 ### Can tiebreaker points be hidden until the game starts?
 **Tags:** tiebreaker, visibility, picks

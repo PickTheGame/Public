@@ -16,16 +16,14 @@ tags:
 ### My pool switched to Confidence picks - can I change it back to Pick'em?
 **Tags:** pool-settings, confidence, pickem, configuration
 
-Pool type is set in pool settings. Commissioners can use **Game Type** to switch between Pick'em and Confidence for upcoming weeks when available.
-
-If the option is locked for your pool, contact support and it can be adjusted for you.
+In **Pool Settings**, open **Confidence & Scoring** or **Pickem & Scoring**. Choose the format while editing is open. **Save for This Week** applies the change once. **Save as Default** also applies it to future weeks.
 
 ### Can submission schedules be changed during the season?
 **Tags:** submission, schedule, pool-settings, deadlines
 
-Yes. Commissioners can modify submission timing anytime:
+For weekly games, open
 
-**Pool Settings -> Submission Schedule**
+**Pool Settings → Submission Schedule**.
 
 Options include:
 
@@ -56,3 +54,8 @@ Yes. Commissioners can turn on **Lock Pool** from the main **Pool Settings** pag
 **Tags:** standings, columns, settings
 
 Yes. Commissioners can open **Standings Columns** and show or hide optional standings stats, including season totals, lowest week, adjusted totals, confidence point totals, and tiebreaker margin.
+
+### How do I change Bracket scoring?
+**Tags:** bracket, round points, scoring, commissioner, playoffs
+
+Set the points for each correct pick by round when creating the pool. To change the values later, open **Pool Settings → Bracket Scoring** and save before bracket picks close. Players can see each round’s value on the bracket.

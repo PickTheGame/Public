@@ -15,12 +15,12 @@ tags:
 ### Do you offer playoff pools?
 **Tags:** playoff, postseason, pools, formats
 
-Yes. In addition to regular-season pools, we offer postseason formats including playoff Pick'em and Super Bowl Squares. You can create or join them from your dashboard when postseason contests are open.
+Yes. Choose **Postseason** during pool setup. NFL and college football playoffs support Bracket pools. You can also play playoff Pick’em or Confidence, or choose a featured game for Squares. Eligible college Survivor pools can continue through the College Football Playoff.
 
 ### Will playoff picks count toward season standings?
 **Tags:** playoff, standings, season, scoring
 
-Yes. If your pool is configured for season-long standings, playoff results will continue to accumulate into the year-to-date totals for all players.
+Check the season phase in your pool rules. If the same pool covers both phases, use the phase filter on Standings to compare regular-season and postseason results. A separate playoff pool has its own standings.
 
 ### Can I see weekly standings throughout the season?
 **Tags:** standings, weekly, results, rankings
@@ -33,14 +33,15 @@ Yes. Pool commissioners and members can view both:
 This allows you to track performance week-by-week as well as overall rankings.
 
 ### What types of pools do you offer?
-**Tags:** pools, formats, confidence, survivor, squares
+**Tags:** pools, formats, confidence, survivor, squares, bracket, pickem
 
 We offer multiple pool formats to fit any group:
 
 - **Pick'Em** - Pick the winner of each game.
 - **Confidence** - Pick winners and rank them for weighted points.
 - **Survivor** - Choose one winning team each week. Pools can allow multiple survivor entries.
-- **Squares** - A grid-based format, ideal for championship games.
+- **Squares** - Claim squares and match the last digits of the teams’ scores.
+- **Bracket** - Predict playoff winners through the championship and earn points for each correct pick.
 
 Pick'Em and Confidence can also be combined with Survivor in the same pool. Pick'Em and Confidence pools may optionally use point spreads and a total-points tiebreaker.
 
@@ -54,7 +55,7 @@ In **Pick'Em**, you simply select the winner of each game. All correct picks are
 ### Can I customize scoring rules?
 **Tags:** scoring, customization, rules
 
-Yes. Commissioners can manage common options in pool and game settings, including game type, weekly game selection, submission schedule, survivor entry rules, and standings columns.
+Yes. Commissioners can set points by round for Bracket, assign Confidence rules for a week or season, and choose when Squares winners are determined. Open **Pool Settings** to see the options for your format.
 
 If your pool needs a rule that is not available in settings, contact support.
 
@@ -69,6 +70,11 @@ You control access by sharing your custom invite link with the people you want t
 **Tags:** limits, pool size, members
 
 No. We support pools of all sizes - from small groups to large organizations.
+
+### How much does a Bracket pool cost?
+**Tags:** pricing, payment, pool size, members, bracket
+
+A Bracket pool charges $1 per player per season. Commissioners can review the pool’s charges under **Pool Settings → Payment**.
 
 ### Can one person join multiple pools?
 **Tags:** multiple pools, account, access
@@ -102,3 +108,8 @@ No problem. You can start a pool at any time during the season and begin play in
 Coach AI is an in-app pool assistant that can work across all pools you can access. You can ask about missing picks, deadlines, current and past standings, player comparisons, pick history, square results, Survivor status, weekly recaps, or where to find a setting.
 
 Coach AI answers using current pool data and may include tables or navigation shortcuts when helpful. It can also submit your picks when you give a complete instruction. Commissioners can use it for supported administrative tasks such as updating settings, sending missing-pick reminders, and submitting picks for a player. Coach AI asks for confirmation before changing pool settings or sending reminders.
+
+### Can Coach AI help me create a pool?
+**Tags:** coach-ai, setup, nfl, commissioner
+
+Yes. Ask Coach AI to create an NFL pool. Choose the options in the chat and review the pool name, format and rules before confirming. For a playoff bracket, you can also choose **Postseason** and **Bracket** in the pool creation form.

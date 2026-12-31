@@ -1,5 +1,5 @@
 ---
-title: Pick and Deadlines
+title: Picks and Deadlines
 slug: picks-deadlines
 category: Picks
 tags:
@@ -15,7 +15,7 @@ tags:
 ### When are picks due each week?
 **Tags:** deadlines, picks, schedule
 
-Deadlines are configurable by pool. Picks can be due:
+For weekly pools, check the submission schedule on Home. Picks can be due:
 
 - Before the first game of the week (usually Thursday night)
 - Before the first game on the league's main day (usually Saturday for College Football and Sunday for NFL)
@@ -47,9 +47,9 @@ If the deadline is set before all games, Thursday games are included. If not, th
 ### Can commissioners adjust deadlines?
 **Tags:** commissioner, deadlines, settings
 
-Yes. Commissioners can modify the submission cutoff at any time by going to:
+For weekly picks, commissioners can review the available cutoffs under
 
-**Pool Settings -> Submission Schedule**
+**Pool Settings → Submission Schedule**. Bracket picks close together at the first kickoff of the pool’s starting round.
 
 ### Can commissioners choose which games I pick each week?
 **Tags:** commissioner, game-selection, weekly, picks
@@ -68,7 +68,7 @@ Each Survivor entry is tracked independently, with its own previous picks and el
 ### Can an eliminated Survivor entry be brought back?
 **Tags:** survivor, buy-back, commissioner, entries
 
-Yes, when the entry is eligible and the current week's picks are still open. Survivor buy-backs are commissioner-managed from **Submission Status** while entering picks on behalf of the player.
+Yes, when the entry is eligible and the current week's picks are still open. Survivor buy-backs are commissioner-managed from **Submit on behalf** while entering picks on behalf of the player.
 
 After a buy-back, that entry resumes as a new buy-in for the current week while keeping its series history.
 
@@ -78,3 +78,18 @@ After a buy-back, that entry resumes as a new buy-in for the current week while 
 If a game is canceled, it does not count as a win or loss.
 
 If a game is postponed and later rescheduled, picks will stand and scoring will update once the game is officially completed.
+
+### How do I fill out a postseason Bracket?
+**Tags:** bracket, playoffs, picks, champion, submit
+
+Open **Pick** and choose the winner of each matchup in your starting round. Follow your winners into the next round and keep going through the championship. Review later rounds if you change an earlier winner, then submit the full bracket before the deadline.
+
+### When do Bracket picks lock?
+**Tags:** bracket, deadline, kickoff, lock, rounds
+
+The whole bracket closes at the first kickoff of your pool’s starting round. If your pool starts in the Divisional Round, for example, submit every remaining round before the first Divisional game. Earlier rounds show actual results.
+
+### Why can I join a Bracket pool but not make picks yet?
+**Tags:** bracket, wild card, matchups, waiting, nfl
+
+NFL pools can open enrollment before Wild Card matchups are set. Check Home for the opening message. If your pool starts later, wait for the previous round to finish so the app can show the teams that advanced.

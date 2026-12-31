@@ -10,12 +10,10 @@ tags:
 
 # Feature Availability FAQ - Pick the Game Pools
 
-### Will you offer college football pools?
-**Tags:** college-football, leagues
+### Can I keep my college Survivor pool going through the playoffs?
+**Tags:** college-football, leagues, survivor, cfp, postseason
 
-Yes. College football pools are supported.
-
-Commissioners can create pools for NFL or College Football, and college teams are grouped by conference in the app.
+Yes. In eligible college Survivor pools, the commissioner can enable **Continue through the College Football Playoff**. Surviving entries keep playing. Check Game Selection for the matchups available each week.
 
 ### Are SMS reminders available?
 **Tags:** roadmap, notifications, sms, push

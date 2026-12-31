@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-10T04:07:17.986Z",
+  "generatedAt": "2026-12-31T13:14:12.895Z",
   "schemaVersion": 1,
   "categories": [
     {
@@ -43,7 +43,7 @@
     },
     {
       "slug": "picks-deadlines",
-      "title": "Pick and Deadlines",
+      "title": "Picks and Deadlines",
       "category": "Picks",
       "tags": [
         "picks",
@@ -114,7 +114,7 @@
     },
     {
       "slug": "super-bowl-squares",
-      "title": "Super Bowl Squares FAQ",
+      "title": "Squares FAQ",
       "category": "squares",
       "tags": [
         "squares",
@@ -150,17 +150,17 @@
       "answerMd": "Yes. Optional SMS pick reminders are available. Open **Account Settings**, choose **Text** under **Pick reminders** (or **Set up text reminders** if no phone is saved), complete the consent form, and verify your number with the six-digit code. Saving a phone number alone does not enroll you.\n\nYou can also reply to Coach AI by text to ask pool questions or submit picks. Email and app push reminders remain separate choices. Read the [SMS reminders release announcement](https://www.pickthegame.com/news/sms-text-reminders/) for an overview."
     },
     {
-      "id": "feature-availability::will-you-offer-college-football-pools",
+      "id": "feature-availability::can-i-keep-my-college-survivor-pool-going-through-the-playoffs",
       "slug": "feature-availability",
       "category": "availability",
       "pageTitle": "Feature Availability FAQ",
-      "question": "Will you offer college football pools?",
+      "question": "Can I keep my college Survivor pool going through the playoffs?",
       "tags": [
         "roadmap",
         "college-football",
         "notifications"
       ],
-      "answerMd": "Yes. College football pools are supported.\n\nCommissioners can create pools for NFL or College Football, and college teams are grouped by conference in the app."
+      "answerMd": "Yes. In eligible college Survivor pools, the commissioner can enable **Continue through the College Football Playoff**. Surviving entries keep playing. Check Game Selection for the matchups available each week."
     },
     {
       "id": "commissioners::can-a-commissioner-edit-someone-else-s-picks",
@@ -177,7 +177,7 @@
         "game-selection",
         "standings"
       ],
-      "answerMd": "Yes. Commissioners can edit a player's picks.\n\nThe player will receive an email notification when changes are made."
+      "answerMd": "Yes. Commissioners can edit a player's picks.\n\nOpen **Pool Settings → Submit on behalf**, select the member and check the saved picks before submitting. The audit log records the submission. The player receives an email if pick-submission notifications are enabled."
     },
     {
       "id": "commissioners::can-a-commissioner-remove-a-player-or-lock-the-pool",
@@ -245,7 +245,7 @@
         "game-selection",
         "standings"
       ],
-      "answerMd": "Yes. Go to:\n\n**Pool Settings -> Week Settings -> Game Selection**\n\nCommissioners can select all games, clear the week, search by team, and choose the exact games that count for the current week."
+      "answerMd": "Yes. Go to:\n\n**Pool Settings → Game Selection**\n\nCommissioners can select all games, clear the week, search by team, and choose the exact games that count for the current week."
     },
     {
       "id": "commissioners::can-commissioners-control-standings-columns",
@@ -262,7 +262,7 @@
         "game-selection",
         "standings"
       ],
-      "answerMd": "Yes. Go to:\n\n**Pool Settings -> Standings Columns**\n\nCommissioners can show or hide total correct picks, lowest week, adjusted totals, confidence point totals, lowest confidence point week, and cumulative tiebreaker margin. Confidence point columns only appear for Confidence pools."
+      "answerMd": "Yes. Go to:\n\n**Pool Settings → Standings Columns**\n\nCommissioners can show or hide total correct picks, lowest week, adjusted totals, confidence point totals, lowest confidence point week, and cumulative tiebreaker margin. Confidence point columns only appear for Confidence pools."
     },
     {
       "id": "commissioners::can-commissioners-customize-pool-rules-mid-season",
@@ -296,7 +296,7 @@
         "game-selection",
         "standings"
       ],
-      "answerMd": "Yes. Go to:\n\n**Pool Settings -> Audit Logs**\n\nThe audit log records activity such as player submissions, commissioner submissions on behalf of players, pool setting changes, and week starts. The table can also be downloaded as a CSV file."
+      "answerMd": "Yes. Go to:\n\n**Pool Settings → Audit Logs**\n\nThe audit log records activity such as player submissions, commissioner submissions on behalf of players, pool setting changes, and week starts. The table can also be downloaded as a CSV file."
     },
     {
       "id": "commissioners::what-powers-does-a-commissioner-have",
@@ -314,6 +314,38 @@
         "standings"
       ],
       "answerMd": "Commissioners have full control over their pool. They can:\n\n- Add players\n- Approve pending join requests and stop new players from joining by locking the pool\n- Modify gameplay settings\n- Choose which games count for a week\n- Configure standings columns\n- View pick submission status\n- Submit picks on behalf of players\n- Edit player picks\n- Send pool-wide updates\n- Review audit logs for submissions and settings changes\n- Manage eligible Survivor buy-backs\n- Remove players"
+    },
+    {
+      "id": "commissioners::where-can-i-check-who-still-needs-to-submit",
+      "slug": "commissioners",
+      "category": "commissioners",
+      "pageTitle": "Commissioner FAQ",
+      "question": "Where can I check who still needs to submit?",
+      "tags": [
+        "commissioner",
+        "admin",
+        "settings",
+        "permissions",
+        "management",
+        "game-selection",
+        "standings"
+      ],
+      "answerMd": "Open **Pool Settings → Submit on behalf** to review member status for your game type. You can enter picks for a member in any format, including Bracket and Squares. Check **Audit Logs** to verify a submission afterward."
+    },
+    {
+      "id": "general::can-coach-ai-help-me-create-a-pool",
+      "slug": "general",
+      "category": "general",
+      "pageTitle": "General FAQ",
+      "question": "Can Coach AI help me create a pool?",
+      "tags": [
+        "playoff",
+        "standings",
+        "season",
+        "pools",
+        "coach-ai"
+      ],
+      "answerMd": "Yes. Ask Coach AI to create an NFL pool. Choose the options in the chat and review the pool name, format and rules before confirming. For a playoff bracket, you can also choose **Postseason** and **Bracket** in the pool creation form."
     },
     {
       "id": "general::can-i-create-a-private-pool",
@@ -343,7 +375,7 @@
         "pools",
         "coach-ai"
       ],
-      "answerMd": "Yes. Commissioners can manage common options in pool and game settings, including game type, weekly game selection, submission schedule, survivor entry rules, and standings columns.\n\nIf your pool needs a rule that is not available in settings, contact support."
+      "answerMd": "Yes. Commissioners can set points by round for Bracket, assign Confidence rules for a week or season, and choose when Squares winners are determined. Open **Pool Settings** to see the options for your format.\n\nIf your pool needs a rule that is not available in settings, contact support."
     },
     {
       "id": "general::can-i-duplicate-a-pool-from-last-season",
@@ -418,7 +450,22 @@
         "pools",
         "coach-ai"
       ],
-      "answerMd": "Yes. In addition to regular-season pools, we offer postseason formats including playoff Pick'em and Super Bowl Squares. You can create or join them from your dashboard when postseason contests are open."
+      "answerMd": "Yes. Choose **Postseason** during pool setup. NFL and college football playoffs support Bracket pools. You can also play playoff Pick’em or Confidence, or choose a featured game for Squares. Eligible college Survivor pools can continue through the College Football Playoff."
+    },
+    {
+      "id": "general::how-much-does-a-bracket-pool-cost",
+      "slug": "general",
+      "category": "general",
+      "pageTitle": "General FAQ",
+      "question": "How much does a Bracket pool cost?",
+      "tags": [
+        "playoff",
+        "standings",
+        "season",
+        "pools",
+        "coach-ai"
+      ],
+      "answerMd": "A Bracket pool charges $1 per player per season. Commissioners can review the pool’s charges under **Pool Settings → Payment**."
     },
     {
       "id": "general::is-there-a-limit-to-how-many-people-can-join-a-pool",
@@ -478,7 +525,7 @@
         "pools",
         "coach-ai"
       ],
-      "answerMd": "We offer multiple pool formats to fit any group:\n\n- **Pick'Em** - Pick the winner of each game.\n- **Confidence** - Pick winners and rank them for weighted points.\n- **Survivor** - Choose one winning team each week. Pools can allow multiple survivor entries.\n- **Squares** - A grid-based format, ideal for championship games.\n\nPick'Em and Confidence can also be combined with Survivor in the same pool. Pick'Em and Confidence pools may optionally use point spreads and a total-points tiebreaker."
+      "answerMd": "We offer multiple pool formats to fit any group:\n\n- **Pick'Em** - Pick the winner of each game.\n- **Confidence** - Pick winners and rank them for weighted points.\n- **Survivor** - Choose one winning team each week. Pools can allow multiple survivor entries.\n- **Squares** - Claim squares and match the last digits of the teams’ scores.\n- **Bracket** - Predict playoff winners through the championship and earn points for each correct pick.\n\nPick'Em and Confidence can also be combined with Survivor in the same pool. Pick'Em and Confidence pools may optionally use point spreads and a total-points tiebreaker."
     },
     {
       "id": "general::what-s-the-difference-between-confidence-and-pick-em-pools",
@@ -508,13 +555,13 @@
         "pools",
         "coach-ai"
       ],
-      "answerMd": "Yes. If your pool is configured for season-long standings, playoff results will continue to accumulate into the year-to-date totals for all players."
+      "answerMd": "Check the season phase in your pool rules. If the same pool covers both phases, use the phase filter on Standings to compare regular-season and postseason results. A separate playoff pool has its own standings."
     },
     {
       "id": "picks-deadlines::are-thursday-games-included-in-the-weekly-deadline",
       "slug": "picks-deadlines",
       "category": "Picks",
-      "pageTitle": "Pick and Deadlines",
+      "pageTitle": "Picks and Deadlines",
       "question": "Are Thursday games included in the weekly deadline?",
       "tags": [
         "picks",
@@ -529,7 +576,7 @@
       "id": "picks-deadlines::can-an-eliminated-survivor-entry-be-brought-back",
       "slug": "picks-deadlines",
       "category": "Picks",
-      "pageTitle": "Pick and Deadlines",
+      "pageTitle": "Picks and Deadlines",
       "question": "Can an eliminated Survivor entry be brought back?",
       "tags": [
         "picks",
@@ -538,13 +585,13 @@
         "submissions",
         "survivor"
       ],
-      "answerMd": "Yes, when the entry is eligible and the current week's picks are still open. Survivor buy-backs are commissioner-managed from **Submission Status** while entering picks on behalf of the player.\n\nAfter a buy-back, that entry resumes as a new buy-in for the current week while keeping its series history."
+      "answerMd": "Yes, when the entry is eligible and the current week's picks are still open. Survivor buy-backs are commissioner-managed from **Submit on behalf** while entering picks on behalf of the player.\n\nAfter a buy-back, that entry resumes as a new buy-in for the current week while keeping its series history."
     },
     {
       "id": "picks-deadlines::can-commissioners-adjust-deadlines",
       "slug": "picks-deadlines",
       "category": "Picks",
-      "pageTitle": "Pick and Deadlines",
+      "pageTitle": "Picks and Deadlines",
       "question": "Can commissioners adjust deadlines?",
       "tags": [
         "picks",
@@ -553,13 +600,13 @@
         "submissions",
         "survivor"
       ],
-      "answerMd": "Yes. Commissioners can modify the submission cutoff at any time by going to:\n\n**Pool Settings -> Submission Schedule**"
+      "answerMd": "For weekly picks, commissioners can review the available cutoffs under\n\n**Pool Settings → Submission Schedule**. Bracket picks close together at the first kickoff of the pool’s starting round."
     },
     {
       "id": "picks-deadlines::can-commissioners-choose-which-games-i-pick-each-week",
       "slug": "picks-deadlines",
       "category": "Picks",
-      "pageTitle": "Pick and Deadlines",
+      "pageTitle": "Picks and Deadlines",
       "question": "Can commissioners choose which games I pick each week?",
       "tags": [
         "picks",
@@ -574,7 +621,7 @@
       "id": "picks-deadlines::can-i-change-my-picks-after-submitting-them",
       "slug": "picks-deadlines",
       "category": "Picks",
-      "pageTitle": "Pick and Deadlines",
+      "pageTitle": "Picks and Deadlines",
       "question": "Can I change my picks after submitting them?",
       "tags": [
         "picks",
@@ -589,7 +636,7 @@
       "id": "picks-deadlines::can-i-make-more-than-one-survivor-pick",
       "slug": "picks-deadlines",
       "category": "Picks",
-      "pageTitle": "Pick and Deadlines",
+      "pageTitle": "Picks and Deadlines",
       "question": "Can I make more than one Survivor pick?",
       "tags": [
         "picks",
@@ -601,10 +648,25 @@
       "answerMd": "It depends on your pool settings. Commissioners can allow extra Survivor entries before your first Survivor submission.\n\nEach Survivor entry is tracked independently, with its own previous picks and eligibility."
     },
     {
+      "id": "picks-deadlines::how-do-i-fill-out-a-postseason-bracket",
+      "slug": "picks-deadlines",
+      "category": "Picks",
+      "pageTitle": "Picks and Deadlines",
+      "question": "How do I fill out a postseason Bracket?",
+      "tags": [
+        "picks",
+        "deadlines",
+        "cutoffs",
+        "submissions",
+        "survivor"
+      ],
+      "answerMd": "Open **Pick** and choose the winner of each matchup in your starting round. Follow your winners into the next round and keep going through the championship. Review later rounds if you change an earlier winner, then submit the full bracket before the deadline."
+    },
+    {
       "id": "picks-deadlines::what-happens-if-a-game-is-postponed-or-canceled",
       "slug": "picks-deadlines",
       "category": "Picks",
-      "pageTitle": "Pick and Deadlines",
+      "pageTitle": "Picks and Deadlines",
       "question": "What happens if a game is postponed or canceled?",
       "tags": [
         "picks",
@@ -619,7 +681,7 @@
       "id": "picks-deadlines::what-happens-if-i-forget-to-make-my-picks",
       "slug": "picks-deadlines",
       "category": "Picks",
-      "pageTitle": "Pick and Deadlines",
+      "pageTitle": "Picks and Deadlines",
       "question": "What happens if I forget to make my picks?",
       "tags": [
         "picks",
@@ -634,7 +696,7 @@
       "id": "picks-deadlines::when-are-picks-due-each-week",
       "slug": "picks-deadlines",
       "category": "Picks",
-      "pageTitle": "Pick and Deadlines",
+      "pageTitle": "Picks and Deadlines",
       "question": "When are picks due each week?",
       "tags": [
         "picks",
@@ -643,7 +705,37 @@
         "submissions",
         "survivor"
       ],
-      "answerMd": "Deadlines are configurable by pool. Picks can be due:\n\n- Before the first game of the week (usually Thursday night)\n- Before the first game on the league's main day (usually Saturday for College Football and Sunday for NFL)\n- At each individual game's scheduled kickoff\n\nYour commissioner selects the submission format during setup."
+      "answerMd": "For weekly pools, check the submission schedule on Home. Picks can be due:\n\n- Before the first game of the week (usually Thursday night)\n- Before the first game on the league's main day (usually Saturday for College Football and Sunday for NFL)\n- At each individual game's scheduled kickoff\n\nYour commissioner selects the submission format during setup."
+    },
+    {
+      "id": "picks-deadlines::when-do-bracket-picks-lock",
+      "slug": "picks-deadlines",
+      "category": "Picks",
+      "pageTitle": "Picks and Deadlines",
+      "question": "When do Bracket picks lock?",
+      "tags": [
+        "picks",
+        "deadlines",
+        "cutoffs",
+        "submissions",
+        "survivor"
+      ],
+      "answerMd": "The whole bracket closes at the first kickoff of your pool’s starting round. If your pool starts in the Divisional Round, for example, submit every remaining round before the first Divisional game. Earlier rounds show actual results."
+    },
+    {
+      "id": "picks-deadlines::why-can-i-join-a-bracket-pool-but-not-make-picks-yet",
+      "slug": "picks-deadlines",
+      "category": "Picks",
+      "pageTitle": "Picks and Deadlines",
+      "question": "Why can I join a Bracket pool but not make picks yet?",
+      "tags": [
+        "picks",
+        "deadlines",
+        "cutoffs",
+        "submissions",
+        "survivor"
+      ],
+      "answerMd": "NFL pools can open enrollment before Wild Card matchups are set. Check Home for the opening message. If your pool starts later, wait for the previous round to finish so the app can show the teams that advanced."
     },
     {
       "id": "pool-settings::can-i-allow-multiple-survivor-entries",
@@ -723,7 +815,23 @@
         "survivor",
         "standings"
       ],
-      "answerMd": "Yes. Commissioners can modify submission timing anytime:\n\n**Pool Settings -> Submission Schedule**\n\nOptions include:\n\n- Before the first game of the week\n- Before the first game on the league's main day (usually Saturday for College Football and Sunday for NFL)\n- Before each game's scheduled kickoff"
+      "answerMd": "For weekly games, open\n\n**Pool Settings → Submission Schedule**.\n\nOptions include:\n\n- Before the first game of the week\n- Before the first game on the league's main day (usually Saturday for College Football and Sunday for NFL)\n- Before each game's scheduled kickoff"
+    },
+    {
+      "id": "pool-settings::how-do-i-change-bracket-scoring",
+      "slug": "pool-settings",
+      "category": "pool-settings",
+      "pageTitle": "Pool Settings FAQ",
+      "question": "How do I change Bracket scoring?",
+      "tags": [
+        "settings",
+        "confidence",
+        "pickem",
+        "submission",
+        "survivor",
+        "standings"
+      ],
+      "answerMd": "Set the points for each correct pick by round when creating the pool. To change the values later, open **Pool Settings → Bracket Scoring** and save before bracket picks close. Players can see each round’s value on the bracket."
     },
     {
       "id": "pool-settings::my-pool-switched-to-confidence-picks-can-i-change-it-back-to-pick-em",
@@ -739,7 +847,7 @@
         "survivor",
         "standings"
       ],
-      "answerMd": "Pool type is set in pool settings. Commissioners can use **Game Type** to switch between Pick'em and Confidence for upcoming weeks when available.\n\nIf the option is locked for your pool, contact support and it can be adjusted for you."
+      "answerMd": "In **Pool Settings**, open **Confidence & Scoring** or **Pickem & Scoring**. Choose the format while editing is open. **Save for This Week** applies the change once. **Save as Default** also applies it to future weeks."
     },
     {
       "id": "scoring-standings::are-ties-in-games-counted-as-wins-or-losses",
@@ -790,7 +898,7 @@
         "results",
         "scenario"
       ],
-      "answerMd": "Yes. On the **Matrix** page, use **Scenario mode** to choose winners for unfinished games and preview projected standings.\n\nScenario mode shows movement from your current rank to the projected rank and identifies the projected leader."
+      "answerMd": "Yes. On the **Matrix** page, use **Scenario mode** to choose winners for unfinished games and preview projected standings.\n\nIf the week uses a tiebreaker, enter a projected total to see how it affects the rankings. Compare your current and projected ranks without changing your submitted picks."
     },
     {
       "id": "scoring-standings::can-i-view-past-weeks-picks",
@@ -844,6 +952,23 @@
       "answerMd": "In Confidence Pools, players rank their picks. The higher a team is ranked, the more points it is worth.\n\nIf the team wins, the player earns the assigned points. If the team loses, they earn zero points for that pick.\n\n**Example:**\n\nIf a player ranks:\n- Chiefs as **16**\n- Eagles as **15**\n- Bills as **14**\n\nAnd the Chiefs and Bills win, but the Eagles lose:\n\nThe player earns:\n- 16 points (Chiefs)\n- 14 points (Bills)\n- 0 points (Eagles)\n\nTotal = **30 points** for the week."
     },
     {
+      "id": "scoring-standings::how-are-postseason-bracket-picks-scored",
+      "slug": "scoring-standings",
+      "category": "scoring",
+      "pageTitle": "Scoring & Standings FAQ",
+      "question": "How are postseason Bracket picks scored?",
+      "tags": [
+        "scoring",
+        "standings",
+        "points",
+        "ties",
+        "confidence",
+        "results",
+        "scenario"
+      ],
+      "answerMd": "Each correct pick earns the points shown for its round. For example, two correct picks worth 2 points each and one worth 4 give you 8 points. In NFL rounds with reseeding, a team you picked to win that round earns credit if it wins in that round, even if its opponent changes."
+    },
+    {
       "id": "scoring-standings::what-happens-if-two-players-finish-with-the-same-record",
       "slug": "scoring-standings",
       "category": "scoring",
@@ -858,7 +983,41 @@
         "results",
         "scenario"
       ],
-      "answerMd": "If two players finish with the same record, it is recorded as a tie in the system.\n\nEach pool determines its own tiebreaker rules or payout structure."
+      "answerMd": "Players who are still tied after the applicable scoring and tiebreaker rules share a rank. Check the standings for the season phase you’re comparing."
+    },
+    {
+      "id": "scoring-standings::when-can-i-see-other-players-brackets",
+      "slug": "scoring-standings",
+      "category": "scoring",
+      "pageTitle": "Scoring & Standings FAQ",
+      "question": "When can I see other players’ brackets?",
+      "tags": [
+        "scoring",
+        "standings",
+        "points",
+        "ties",
+        "confidence",
+        "results",
+        "scenario"
+      ],
+      "answerMd": "You can check the standings before the deadline. Other players’ selections stay hidden until bracket picks close. After that, open **Matrix** to compare picks and **Standings** to follow the scores."
+    },
+    {
+      "id": "scoring-standings::where-can-i-find-the-season-recap",
+      "slug": "scoring-standings",
+      "category": "scoring",
+      "pageTitle": "Scoring & Standings FAQ",
+      "question": "Where can I find the season recap?",
+      "tags": [
+        "scoring",
+        "standings",
+        "points",
+        "ties",
+        "confidence",
+        "results",
+        "scenario"
+      ],
+      "answerMd": "Open **Home** in a completed pool and look for the season recap. When the recap is ready, expand it to review the winners and awards. Use Standings to compare results by phase in pools that span both the regular season and playoffs."
     },
     {
       "id": "scoring-standings::where-can-i-see-the-weekly-recap",
@@ -960,7 +1119,7 @@
         "preseason",
         "game-selection"
       ],
-      "answerMd": "We currently support:\n\n- NFL\n- College Football"
+      "answerMd": "Choose **NFL** or **College Football**. Both support postseason Bracket pools. For college postseason weekly pools, playoff games are selected by default. Commissioners can add bowl games in **Game Selection**."
     },
     {
       "id": "season-game-rules::what-time-zone-are-deadlines-based-on",
@@ -977,13 +1136,26 @@
         "preseason",
         "game-selection"
       ],
-      "answerMd": "Game times are displayed in your local time zone, but the deadline is not tied to a fixed clock time in one time zone.\n\nPicks lock according to the pool's submission schedule and the games' official kickoff times."
+      "answerMd": "The app displays game times in local time and records your device time zone when you sign in. Changing time zones changes the displayed time, not the kickoff.\n\nPicks lock according to the pool's submission schedule and the games' official kickoff times."
+    },
+    {
+      "id": "super-bowl-squares::how-do-i-claim-squares",
+      "slug": "super-bowl-squares",
+      "category": "squares",
+      "pageTitle": "Squares FAQ",
+      "question": "How do I claim squares?",
+      "tags": [
+        "squares",
+        "superbowl",
+        "grid"
+      ],
+      "answerMd": "Open **Pick**, select available squares up to your pool’s limit and save. On a phone, use the save bar at the bottom of the board. Check the board again to confirm your selections."
     },
     {
       "id": "super-bowl-squares::what-squares-options-can-a-commissioner-configure",
       "slug": "super-bowl-squares",
       "category": "squares",
-      "pageTitle": "Super Bowl Squares FAQ",
+      "pageTitle": "Squares FAQ",
       "question": "What Squares options can a commissioner configure?",
       "tags": [
         "squares",
@@ -996,7 +1168,7 @@
       "id": "super-bowl-squares::when-are-square-numbers-assigned",
       "slug": "super-bowl-squares",
       "category": "squares",
-      "pageTitle": "Super Bowl Squares FAQ",
+      "pageTitle": "Squares FAQ",
       "question": "When are square numbers assigned?",
       "tags": [
         "squares",
@@ -1004,6 +1176,19 @@
         "grid"
       ],
       "answerMd": "If **Use Random Numbers** is enabled, the row and column numbers are assigned when the grid fills or the associated game starts, whichever happens first.\n\nIf random numbers are disabled, the grid uses fixed number order."
+    },
+    {
+      "id": "super-bowl-squares::which-games-can-i-use-for-squares",
+      "slug": "super-bowl-squares",
+      "category": "squares",
+      "pageTitle": "Squares FAQ",
+      "question": "Which games can I use for Squares?",
+      "tags": [
+        "squares",
+        "superbowl",
+        "grid"
+      ],
+      "answerMd": "Choose **Squares** during setup and select an available event. The game list includes College Football Playoff matchups and the Super Bowl. Check the teams and kickoff before inviting players."
     },
     {
       "id": "platform-technical::can-i-receive-email-or-sms-reminders",
@@ -1214,6 +1399,22 @@
       "answerMd": "First, confirm that pick due notifications are enabled in **Account Settings**.\n\nThen check your spam or junk folder. If you're still not receiving emails, contact support for assistance."
     },
     {
+      "id": "platform-technical::why-do-kickoff-times-look-different-when-i-travel",
+      "slug": "platform-technical",
+      "category": "technical",
+      "pageTitle": "Platform & Technical FAQ",
+      "question": "Why do kickoff times look different when I travel?",
+      "tags": [
+        "mobile",
+        "app",
+        "browser",
+        "notifications",
+        "email",
+        "push"
+      ],
+      "answerMd": "The app saves your device’s time zone to your account when you sign in. Check your device’s time zone and the deadline shown on Home. A game kicking off at 8 p.m. Eastern starts at 5 p.m. Pacific for everyone making picks."
+    },
+    {
       "id": "tiebreakers::can-everyone-in-my-pool-see-tiebreaker-results-in-standings",
       "slug": "tiebreakers",
       "category": "tiebreakers",
@@ -1250,7 +1451,7 @@
         "scoring",
         "rules"
       ],
-      "answerMd": "The tiebreaker is based on **closest to the actual points scored**, regardless of whether the guess is over or under.  \nThe difference from the actual score is what matters.\n\nExample:\n\n| Guess | Actual | Difference |\n|-------------|--------------|-----------|\n| 40 | 44 | 4 | \n| 48 | 44 | 4 | \n\nBoth are equally close."
+      "answerMd": "For weekly Pick’em and Confidence pools with a tiebreaker, predict the combined score of the designated game. The winner among tied players is **closest to the actual total**, regardless of whether the guess is over or under.  \nThe difference from the actual score is what matters.\n\nExample:\n\n| Guess | Actual | Difference |\n|-------------|--------------|-----------|\n| 40 | 44 | 4 | \n| 48 | 44 | 4 | \n\nBoth are equally close. If their other scoring results match, the players share a rank."
     }
   ]
 }

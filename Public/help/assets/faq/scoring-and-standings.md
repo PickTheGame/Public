@@ -17,9 +17,7 @@ tags:
 ### What happens if two players finish with the same record?
 **Tags:** ties, standings, results
 
-If two players finish with the same record, it is recorded as a tie in the system.
-
-Each pool determines its own tiebreaker rules or payout structure.
+Players who are still tied after the applicable scoring and tiebreaker rules share a rank. Check the standings for the season phase you’re comparing.
 
 ### Are ties in games counted as wins or losses?
 **Tags:** ties, scoring, rules
@@ -59,7 +57,7 @@ Yes. Past weeks can be viewed from the **Matrix** page by selecting a season and
 
 Yes. On the **Matrix** page, use **Scenario mode** to choose winners for unfinished games and preview projected standings.
 
-Scenario mode shows movement from your current rank to the projected rank and identifies the projected leader.
+If the week uses a tiebreaker, enter a projected total to see how it affects the rankings. Compare your current and projected ranks without changing your submitted picks.
 
 ### Where can I see the weekly recap?
 **Tags:** recap, weekly, results, home
@@ -77,3 +75,18 @@ Available columns include total correct picks, lowest weekly correct-pick count,
 **Tags:** export, csv, standings
 
 Yes. Standings, winners, Survivor history, matrices, and other tables that show a **Download CSV** action can be exported for use in Excel or other spreadsheet software.
+
+### How are postseason Bracket picks scored?
+**Tags:** bracket, matrix, scoring, standings, reseeding, nfl
+
+Each correct pick earns the points shown for its round. For example, two correct picks worth 2 points each and one worth 4 give you 8 points. In NFL rounds with reseeding, a team you picked to win that round earns credit if it wins in that round, even if its opponent changes.
+
+### When can I see other players’ brackets?
+**Tags:** bracket, standings, matrix, visibility, lock
+
+You can check the standings before the deadline. Other players’ selections stay hidden until bracket picks close. After that, open **Matrix** to compare picks and **Standings** to follow the scores.
+
+### Where can I find the season recap?
+**Tags:** recap, awards, winners, season, home
+
+Open **Home** in a completed pool and look for the season recap. When the recap is ready, expand it to review the winners and awards. Use Standings to compare results by phase in pools that span both the regular season and playoffs.

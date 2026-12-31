@@ -17,10 +17,7 @@ tags:
 ### What leagues do you support?
 **Tags:** leagues, nfl, college
 
-We currently support:
-
-- NFL
-- College Football
+Choose **NFL** or **College Football**. Both support postseason Bracket pools. For college postseason weekly pools, playoff games are selected by default. Commissioners can add bowl games in **Game Selection**.
 
 ### Can my pool include only some games in a week?
 **Tags:** game-selection, weekly, rules
@@ -32,7 +29,7 @@ Only selected games appear for picks and scoring. Selected games lock when the w
 ### What time zone are deadlines based on?
 **Tags:** deadlines, kickoff, timing
 
-Game times are displayed in your local time zone, but the deadline is not tied to a fixed clock time in one time zone.
+The app displays game times in local time and records your device time zone when you sign in. Changing time zones changes the displayed time, not the kickoff.
 
 Picks lock according to the pool's submission schedule and the games' official kickoff times.
 
